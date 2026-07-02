@@ -90,7 +90,7 @@
 		<br />
 		<div>
 			<p class="h6">1. 在HTML的head标签中添加以下的代码，引入"pinyin-pro"和"@pinyin-pro/data/complete"拼音包。</p>
-			<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre>
+			<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre><code>
 &lt;script type=&quot;importmap&quot;&gt;
 {
 	&quot;imports&quot;: {
@@ -100,28 +100,28 @@
 	}
 }
 &lt;/script&gt;
-</pre></span></div>
-	</div>
-	<br />
-	<div>
+</code></pre></span></div>
+		</div>
+		<br />
+		<div>
 		<p class="h6">2. 下面是使用使用内置词典(默认)的代码示例。</p>
-		<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre>
+		<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre><code>
 &lt;script type=&quot;module&quot;&gt;
 	import { pinyin } from &apos;pinyin-pro&apos;;
 
 	const result1 = pinyin(&apos;小明硕士毕业于中国科学院计算所，后在日本京都大学深造&apos;);
 &lt;/script&gt;
-</pre></span></div>
-	</div>
-	<br />
-	<div>
-		<span class="h6">※使用内置词典(默认)的使用示例：</span><br />
-		<span id="shili01">小明硕士毕业于中国科学院计算所，后在日本京都大学深造。</span>
-	</div>
-	<br />
-	<div>
-		<p class="h6">3. 下面是使用现代汉语词典的代码示例。</p>
-		<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre>
+</code></pre></span></div>
+		</div>
+		<br />
+		<div>
+			<span class="h6">※使用内置词典(默认)的使用示例：</span><br />
+			<span id="shili01">小明硕士毕业于中国科学院计算所，后在日本京都大学深造。</span>
+		</div>
+		<br />
+		<div>
+			<p class="h6">3. 下面是使用现代汉语词典的代码示例。</p>
+			<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre><code>
 &lt;script type=&quot;module&quot;&gt;
 	import { pinyin, addDict } from &apos;pinyin-pro&apos;;
 	import ModernChineseDict from &apos;@pinyin-pro/data/modern&apos;;
@@ -130,17 +130,17 @@
 
 	const result = pinyin(&apos;小明硕士毕业于中国科学院计算所，后在日本京都大学深造&apos;);
 &lt;/script&gt;
-</pre></div>
-	</div>
-	<br />
-	<div>
-		<span class="h6">※使用现代汉语词典的使用示例：</span><br />
-		<span id="shili02">小明硕士毕业于中国科学院计算所，后在日本京都大学深造。</span>
-	</div>
-	<br />
-	<div>
+</code></pre></span></div>
+		</div>
+		<br />
+		<div>
+			<span class="h6">※使用现代汉语词典的使用示例：</span><br />
+			<span id="shili02">小明硕士毕业于中国科学院计算所，后在日本京都大学深造。</span>
+		</div>
+		<br />
+		<div>
 		<p class="h6">4. 下面是使用完整词典的代码示例。</p>
-		<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre>
+		<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre><code>
 &lt;script type=&quot;module&quot;&gt;
 	import { pinyin, addDict } from &apos;pinyin-pro&apos;;
 	import CompleteDict from &apos;@pinyin-pro/data/complete&apos;;
@@ -149,15 +149,78 @@
 
 	const result = pinyin(&apos;小明硕士毕业于中国科学院计算所，后在日本京都大学深造&apos;);
 &lt;/script&gt;
-</pre></span></div>
+</code></pre></span></div>
 		</div>
 		<br />
 		<div>
 			<span class="h6">※使用使用完整词典的使用示例：</span><br />
 			<span id="shili03">小明硕士毕业于中国科学院计算所，后在日本京都大学深造。</span>
 		</div>
-	</div>
+		<br />
+		<div>
+			<p class="h6">5. pinyin-pro的完整HTML示例。(从我其他文章拷贝过来的)</p>
+			<p class="h6">下面的代码也可以在<a href="https://www.w3schools.com/jquery/tryit.asp?filename=tryjquery_event_ready" target="_blank">w3schools.com</a>的网上编辑器进行测试。需要自己把下面的代码拷贝过去。</p>
+			<div class="w3-code htmlHigh notranslate"><span class="form-control form-control-sm"><pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-Hans"&gt;
+&lt;head&gt;
+  &lt;script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"&gt;&lt;/script&gt;
 
+  &lt;script type="importmap"&gt;
+  {
+    "imports": {
+      "pinyin-pro": "https://esm.sh/pinyin-pro",
+      "@pinyin-pro/data/complete": "https://esm.sh/@pinyin-pro/data/dist/complete"
+    }
+  }
+  &lt;/script&gt;
+
+  &lt;style&gt;
+    html, body, p {
+      font-family: 'Microsoft Yahei UI', NSimSun, sans-serif;
+    }
+
+    .py-result-item {
+      margin-top: 5px;
+      margin-bottom: 0px;
+      margin-right: 0px;
+      margin-left: 5px;
+      min-width: 50px;
+    }
+
+    .py-result-item .py-chinese-item {
+      width: auto;
+      color: blue;
+    }
+
+    .py-pinyin-item {
+      font-size: 80%;
+      font-family: 'Microsoft Yahei', NSimSun, sans-serif;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;p&gt;小明硕士毕业于中国科学院计算所，后在日本京都大学深造。&lt;/p&gt;
+
+  &lt;button&gt;给上面的中文标注拼音&lt;/button&gt;
+
+  &lt;script type="module"&gt;
+    import { html, addDict } from 'pinyin-pro';
+
+    import CompleteDict from '@pinyin-pro/data/complete';
+
+    $(document).ready(function () {
+      $("button").click(function () {
+        addDict(CompleteDict);
+        $("p").html(html($("p").text()));
+      });
+    });
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre></span></div>
+		</div>
 	<script type="module">
 		import ModernChineseDict from '@pinyin-pro/data/modern';
 		import CompleteDict from '@pinyin-pro/data/complete';
