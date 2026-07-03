@@ -68,20 +68,15 @@
 						<span class="visually-hidden">Home</span>
 					</a>
 				</li>
-				<li class="breadcrumb-item active" aria-current="page">
-					PowerShell 检索 Excel 文件内容
-				</li>
+				<li class="breadcrumb-item active" aria-current="page">PowerShell 检索 Excel 文件内容</li>
 			</ol>
 		</nav>
 	</div>
 
     <div class="container">
-        <h1>
-            <p style="text-align: center">PowerShell 检索 Excel 文件内容</p>
-        </h1>
-        <p><span class="h6">这个脚本能够搜索指定目录下的Excel文件
-                (*.xls,*.xlsm,*.xlsx)中存在指定的字符串，并且返回文件名、工作表名、单元格坐标和单元格值到CSV文件、Excel文件和控制台。</span></p>
-        <p><span class="h6">能够从大量Excel文件中搜索包含特定字符串的文件及内容，并输出到CSV文件、Excel文件和控制台。</span></p>
+        <h1><p style="text-align: center">PowerShell 检索 Excel 文件内容</p></h1>
+        <p style="text-align: center" class="h6">更新日期：2026/07/03 22:03:52</p><br/>
+        <p><span class="h6">这个脚本能够指定字符串，搜索指定目录下包括子目录的 Excel 文件(*.xls,*.xlsm,*.xlsx)，返回：文件名、工作表名、单元格坐标、单元格值，输出到控制台，并保存结果到 CSV 文件和 Excel 文件。</span></p>
         <div class="w3-code notranslate"><span class="form-control form-control-sm"><pre><code>
 &lt;#
 .SYNOPSIS
@@ -95,8 +90,8 @@ PS &gt; Search-Excel.ps1 -TargetDir:&quot;检索目录&quot; -Keayword:&quot;检
 #&gt;
 
 param (
-    [string]$TargetDir = &quot;.\&quot;,                            # 默认的检索目录：当前目录
-    [string]$Keyword = &quot;检索文字列&quot;                       # 默认的检索文字列
+    [string]$TargetDir = &quot;.\&quot;,                          # 默认的检索目录：当前目录
+    [string]$Keyword = &quot;检索文字列&quot;                      # 默认的检索文字列
 )
 
 # 结果保存的Excel文件名
@@ -217,7 +212,7 @@ Search-Excel $TargetDir $Keyword $resultExcelFile $resultCsvFile
     <!-- FOOTER -->
     <footer class="container site-footer noto-sans-sc-400">
         <div class="float-end mb-1"><a href="#">返回页首</a></div>
-        <div class="mb-0 text-body-secondary">&copy; Copyright (C) 2024 by 网途 <br />初版 : 2024年08月27日 最終更新 : 2024年08月27日</div>
+        <div class="mb-0 text-body-secondary">&copy; Copyright (C) 2024 by 网途 <br />初版 : 2024年08月27日 最終更新 : 2026年07月03日</div>
     </footer>
 
 	<script>
